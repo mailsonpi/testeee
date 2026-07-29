@@ -1,0 +1,23 @@
+PROJETO: FARMÁCIA MASCARENHAS
+
+Arquivos:
+- index.html
+- css/style.css
+- js/script.js
+- img/logo-colorida.png
+- img/logo-clara.png
+
+ENVIO DO FORMULÁRIO:
+O formulário está configurado para enviar os dados para:
+mailsonalmeida835@gmail.com
+
+Na primeira utilização:
+1. Publique o projeto em uma hospedagem.
+2. Faça um envio de teste.
+3. Acesse o e-mail configurado.
+4. Confirme a ativação enviada pelo FormSubmit.
+
+ANTES DE PUBLICAR:
+- Altere o número de WhatsApp no index.html.
+- Altere o telefone exibido.
+- Confirme o endereço do Instagram.

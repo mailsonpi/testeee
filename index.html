@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Formulário de atendimento da Farmácia Mascarenhas">
+  <title>Farmácia Mascarenhas</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-shape hero-shape-one"></div>
+    <div class="hero-shape hero-shape-two"></div>
+
+    <div class="hero-content">
+      <img
+        src="img/logo-clara.png"
+        alt="Farmácia Mascarenhas"
+        class="logo"
+      >
+
+      <h1>
+        Cuidar de você é a nossa
+        <strong>maior prioridade!</strong>
+      </h1>
+
+      <p class="hero-subtitle">
+        Preencha o formulário e conte para a nossa equipe como podemos ajudar.
+      </p>
+
+      <div class="beneficios">
+        <div class="beneficio">
+          <div class="beneficio-icone">❤</div>
+          <div>
+            <span>Atendimento</span>
+            <strong>Humanizado</strong>
+          </div>
+        </div>
+
+        <div class="divisor"></div>
+
+        <div class="beneficio">
+          <div class="beneficio-icone">✚</div>
+          <div>
+            <span>Cuidado e</span>
+            <strong>Bem-estar</strong>
+          </div>
+        </div>
+
+        <div class="divisor"></div>
+
+        <div class="beneficio">
+          <div class="beneficio-icone">✓</div>
+          <div>
+            <span>Segurança e</span>
+            <strong>Confiança</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="pagina">
+    <section class="form-card">
+      <div class="form-cabecalho">
+        <div class="icone-destaque">✚</div>
+        <div>
+          <h2>Como podemos ajudar?</h2>
+          <p>Preencha seus dados e nossa equipe entrará em contato.</p>
+        </div>
+      </div>
+
+      <div class="linha-destaque"></div>
+
+      <form
+        id="formularioLeads"
+        action="https://formsubmit.co/mailsonalmeida835@gmail.com"
+        method="POST"
+      >
+        <input type="hidden" name="_subject" value="Novo lead - Farmácia Mascarenhas">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+
+        <div class="campo-grid">
+          <div class="campo-icone">👤</div>
+          <div class="campo">
+            <label for="nome">Nome completo:</label>
+            <input
+              type="text"
+              id="nome"
+              name="Nome completo"
+              placeholder="Digite seu nome completo"
+              minlength="3"
+              maxlength="120"
+              autocomplete="name"
+              required
+            >
+          </div>
+        </div>
+
+        <div class="campo-grid">
+          <div class="campo-icone">📍</div>
+          <div class="campo">
+            <label for="endereco">Endereço:</label>
+            <input
+              type="text"
+              id="endereco"
+              name="Endereço"
+              placeholder="Digite seu endereço completo"
+              minlength="5"
+              maxlength="200"
+              autocomplete="street-address"
+              required
+            >
+          </div>
+        </div>
+
+        <div class="campo-grid">
+          <div class="campo-icone">👥</div>
+          <div class="campo">
+            <span class="label">Sexo:</span>
+
+            <div class="opcoes-sexo">
+              <label class="opcao-sexo">
+                <input type="radio" name="Sexo" value="Masculino" required>
+                <span class="radio-custom"></span>
+                Masculino
+              </label>
+
+              <label class="opcao-sexo">
+                <input type="radio" name="Sexo" value="Feminino">
+                <span class="radio-custom"></span>
+                Feminino
+              </label>
+
+              <label class="opcao-sexo">
+                <input type="radio" name="Sexo" value="Prefiro não informar">
+                <span class="radio-custom"></span>
+                Prefiro não informar
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="campo-grid">
+          <div class="campo-icone">📅</div>
+          <div class="campo">
+            <label for="dataNascimento">Data de nascimento:</label>
+            <input
+              type="date"
+              id="dataNascimento"
+              name="Data de nascimento"
+              autocomplete="bday"
+              required
+            >
+          </div>
+        </div>
+
+        <div class="campo-grid">
+          <div class="campo-icone">💬</div>
+          <div class="campo">
+            <label for="ajuda">Digite aqui como podemos te ajudar:</label>
+            <textarea
+              id="ajuda"
+              name="Como podemos ajudar"
+              placeholder="Conte um pouco sobre o que você precisa..."
+              minlength="10"
+              maxlength="1500"
+              required
+            ></textarea>
+          </div>
+        </div>
+
+        <div class="campo-invisivel" aria-hidden="true">
+          <label for="empresa">Não preencha este campo</label>
+          <input
+            type="text"
+            id="empresa"
+            name="_honey"
+            tabindex="-1"
+            autocomplete="off"
+          >
+        </div>
+
+        <button type="submit" id="botaoEnviar" class="botao-enviar">
+          <span class="botao-icone">➤</span>
+          ENVIAR INFORMAÇÕES
+        </button>
+
+        <p class="aviso-seguranca">🔒 Seus dados estão seguros conosco.</p>
+      </form>
+    </section>
+
+    <section class="seguranca-card">
+      <div class="seguranca-icone">✓</div>
+
+      <div class="seguranca-texto">
+        <h3>Seus dados estão protegidos!</h3>
+        <p>
+          Suas informações serão utilizadas somente para entrarmos em contato
+          e oferecermos o melhor atendimento para você.
+        </p>
+      </div>
+
+      <div class="cruz-decorativa">✚</div>
+    </section>
+
+    <footer class="rodape">
+      <a href="https://wa.me/5575998445865" target="_blank" rel="noopener">
+        <span>◉</span>
+        (75) 998445865
+      </a>
+
+      <div class="rodape-divisor"></div>
+
+      <a href="#" target="_blank" rel="noopener">
+        <span>◎</span>
+        @farmacia_mascarenhas
+      </a>
+    </footer>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
